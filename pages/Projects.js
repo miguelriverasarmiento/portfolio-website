@@ -66,6 +66,55 @@ const Projects = () => {
             className="w-[100%] h-[100%] shadow-2xl"
             width={300}
             height={300}
+            src="/img/flags-api.png"
+            alt=""
+          />
+          <div
+            className="bg-[#000000bd] absolute w-[100%] h-[100%]
+                top-0 opacity-0 transition duraction-500 group-hover:opacity-100
+                grid place-items-center text-blue-300 text-[12px] sm:text-[15px] 
+                md:text-[17px]"
+          >
+            Flags countries api
+          </div>
+        </div>
+
+        <div
+          className="flex flex-col text-left w-[80%] px-3 py-3 text-[12px] sm:text-[15px] font-mono 
+            shadow-2xl shadow hover:shadow-xl text-teal-950"
+        >
+          This project is a web application that displays flags and details of
+          every country of the world, it also has a select option to choose by
+          continent. Is built with React, typeScript, y tailwind.css.
+          <div className="flex flex-col text-left mt-2 rounded shadow-sm">
+            <div className="flex flex-row">
+              <div>
+                <TbLink className="text-red-800 text-[22px] pr-1" />
+              </div>
+              <div>
+                <Link href="https://flags-countries-api.vercel.app/">
+                  Go to Flags countries api
+                </Link>
+              </div>
+            </div>
+            <div className="flex flex-row">
+              <div>
+                <RiGitRepositoryLine className="text-red-800 text-[22px] pr-1" />
+              </div>
+              <div>
+                <Link href="https://github.com/miguelriverasarmiento/Rest-countries-api">
+                  Go to repository
+                </Link>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div className="flex flex-col items-center relative group">
+          <Image
+            className="w-[100%] h-[100%] shadow-2xl"
+            width={300}
+            height={300}
             src="/img/buscador.png"
             alt=""
           />

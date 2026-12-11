@@ -112,7 +112,7 @@ const Skills = () => {
           Next.js
           <div className="grid grid-cols-3 place-items-center text-gray-700 text-[12px] font-medium">
             <div className="bg-gray-700 h-[4px] w-[24px] col-span-2"></div>
-            <div>&nbsp;60%</div>
+            <div>&nbsp;90%</div>
           </div>
         </div>
 
@@ -131,6 +131,24 @@ const Skills = () => {
           <div className="grid grid-cols-3 place-items-center text-gray-700 text-[12px] font-medium">
             <div className="bg-gray-700 h-[4px] w-[28px] col-span-2"></div>
             <div>&nbsp;90%</div>
+          </div>
+        </div>
+
+        <div
+          className="shadow-lg flex flex-col items-center w-[150px] h-[200px] gap-4 px-5 pt-0 
+            bg-neutral-500 text-green-300"
+        >
+          <Image
+            width={300}
+            height={300}
+            className="w-[78px] mx-0 mt-5"
+            src="/img/opencode.png"
+            alt=""
+          />
+          OpenCode
+          <div className="grid grid-cols-3 place-items-center text-gray-700 text-[12px] font-medium">
+            <div className="bg-gray-700 h-[4px] w-[28px] col-span-2"></div>
+            <div>&nbsp;100%</div>
           </div>
         </div>
       </div>

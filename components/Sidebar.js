@@ -16,7 +16,7 @@ const Sidebar = ({ isOpen, toggleSidebar }) => {
         <RiCloseFill />
       </div>
 
-      <div className="flex flex-col gap-4 text-[28px]">
+      <div className="flex flex-col gap-4 text-[28px] font-display font-medium tracking-wide">
         <Link className="hover-text-[#ff4D41]" href="/" legacyBehavior>
           Start
         </Link>

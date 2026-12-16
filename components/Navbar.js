@@ -32,7 +32,7 @@ const Navbar = ({ toggleSidebar }) => {
           </Link>
         </div>
         <a
-          href="./Miguel_Rivera_CV_En.pdf"
+          href="./Miguel_Rivera_CV_2026-27.pdf"
           className="hidden md:flex border border-stone-700 px-4 py-1 text-stone-950 rounded-[5px] 
                     font-display text-[12px] font-semibold uppercase tracking-[0.12em]
                     items-center gap-2 hover:text-sky-950 hover:border-sky-950 transition duration-200"
